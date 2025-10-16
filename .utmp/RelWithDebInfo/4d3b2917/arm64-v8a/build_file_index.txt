@@ -1,0 +1,2 @@
+D:\PhuongAnh\Game3D\Game3D_2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\PhuongAnh\Game3D\Game3D_2\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
